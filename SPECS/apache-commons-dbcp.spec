@@ -3,7 +3,7 @@
 
 Name:             apache-%{short_name}
 Version:          1.4
-Release:          16%{?dist}
+Release:          17%{?dist}
 Summary:          Apache Commons DataBase Pooling Package
 License:          ASL 2.0
 URL:              http://commons.apache.org/%{base_name}/
@@ -63,6 +63,9 @@ iconv -f iso8859-1 -t utf-8 RELEASE-NOTES.txt > RELEASE-NOTES.txt.conv && mv -f 
 %doc LICENSE.txt NOTICE.txt
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.4-17
+- Mass rebuild 2013-12-27
+
 * Fri Sep 20 2013 Mikolaj Izdebski <mizdebsk@redhat.com> - 1.4-16
 - Add BuildRequires on apache-commons-parent >= 26-7
 
